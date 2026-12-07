@@ -63,3 +63,14 @@ Stock is stored on the product row, and `/products/<id>/adjust` is the only rout
 ---
 
 Built by [Manzi](https://github.com/Manzi-ol) - Phase 4: Full Stack & Impact.
+
+## Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Manzi-ol/inventory-management)
+
+The repo ships a `render.yaml` blueprint, a `Procfile`, and a `Dockerfile`, so it can run on any container host:
+
+```bash
+docker build -t inventory-management .
+docker run -p 8000:8000 -e PORT=8000 inventory-management
+```
